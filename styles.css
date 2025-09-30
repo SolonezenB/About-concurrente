@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #e0f7fa);
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem;
+  background: #2196f3;
+  color: white;
+}
+
+.equipo, .formulario {
+  padding: 2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.miembros {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.miembro {
+  background: white;
+  padding: 1rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+  transition: transform .3s;
+}
+
+.miembro:hover {
+  transform: scale(1.05) rotate(-1deg);
+}
+
+.egg {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 2rem;
+  animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+  from { transform: translateY(0);}
+  to   { transform: translateY(-10px);}
+}
