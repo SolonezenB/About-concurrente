@@ -12,5 +12,16 @@
   "license": "ISC",
   "dependencies": {
     "ws": "^8.18.3"
-  }
+  },
+  "devDependencies": {
+    "sass": "^1.93.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SolonezenB/About-concurrente.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SolonezenB/About-concurrente/issues"
+  },
+  "homepage": "https://github.com/SolonezenB/About-concurrente#readme"
 }

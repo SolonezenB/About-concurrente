@@ -28,10 +28,9 @@ body {
   background: white;
   padding: 1rem;
   border-radius: 15px;
-  box-shadow: 0 5px 15px rgba(0,0,0,.1);
-  transition: transform .3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
 }
-
 .miembro:hover {
   transform: scale(1.05) rotate(-1deg);
 }
@@ -46,6 +45,12 @@ body {
 }
 
 @keyframes bounce {
-  from { transform: translateY(0);}
-  to   { transform: translateY(-10px);}
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10px);
+  }
 }
+
+/*# sourceMappingURL=styles.css.map */
